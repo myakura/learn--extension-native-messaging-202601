@@ -1,0 +1,9 @@
+{
+  "name": "com.myakura.save_to_markdown",
+  "description": "Save current tab info to Markdown file",
+  "path": "/Users/myakura/learn/extension-native-messaging-202601/host.sh",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://nbeglmanalmmdbemdilpjokckkfmipea/"
+  ]
+}
